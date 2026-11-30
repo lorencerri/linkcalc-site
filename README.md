@@ -1,5 +1,5 @@
 # LinkCalc site
 
-Support and privacy pages for LinkCalc at https://linkcalc.plexi.dev, served by Cloudflare (static assets). Plain HTML in `public/`, no build step.
+Support and privacy pages for LinkCalc at https://linkcalc.plexi.dev.
 
-Deploy: `npx wrangler deploy`
+Plain HTML in `public/`, no build step. Cloudflare Pages is connected to this repo: every push to `main` deploys.

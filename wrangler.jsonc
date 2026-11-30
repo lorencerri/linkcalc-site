@@ -1,7 +1,0 @@
-{
-  // Static pages served by Cloudflare (Workers static assets) at linkcalc.plexi.dev.
-  "name": "linkcalc",
-  "compatibility_date": "2026-11-01",
-  "assets": { "directory": "./public", "html_handling": "auto-trailing-slash" },
-  "routes": [{ "pattern": "linkcalc.plexi.dev", "custom_domain": true }]
-}
